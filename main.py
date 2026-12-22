@@ -3,6 +3,7 @@
 import os
 
 # The joke, sharpened: the jeans remember lunch; the pajamas forgive it.
+# Structure: jeans = memory and judgment; pajamas = elastic-waistband payoff.
 LINE = (
     "My jeans saw what I had for lunch and refuse to close, so I'm "
     "relying on the pajamas: no memory, no judgment, just an elastic waistband."
